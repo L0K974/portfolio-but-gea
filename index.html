@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Prénom Nom | BUT GEA</title>
+  <meta name="description" content="Portfolio d'étudiant(e) en 2e année de BUT GEA — compétences en gestion comptable, fiscale et financière.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__logo">P<span>N</span></a>
+      <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets &amp; SAÉ</a></li>
+        <li><a href="#calculateur">Outil</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">BUT GEA · 2e année · Parcours GC2F</p>
+          <h1>Prénom <em>Nom</em></h1>
+          <p class="hero__lead">
+            Étudiant(e) en Gestion des Entreprises et des Administrations, spécialisé(e) en
+            <strong>gestion comptable, fiscale et financière</strong>. J'aime transformer des chiffres
+            en décisions claires.
+          </p>
+          <div class="hero__actions">
+            <a href="#projets" class="btn btn--primary">Voir mes projets</a>
+            <a href="assets/CV.pdf" class="btn btn--ghost" download>Télécharger mon CV</a>
+          </div>
+        </div>
+        <div class="hero__card" aria-hidden="true">
+          <div class="kpi">
+            <span class="kpi__label">Fonds de roulement</span>
+            <span class="kpi__value">+ 124 k€</span>
+            <span class="kpi__trend up">▲ 8,2 %</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">BFR</span>
+            <span class="kpi__value">86 k€</span>
+            <span class="kpi__trend down">▼ 3,1 %</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">Trésorerie nette</span>
+            <span class="kpi__value">+ 38 k€</span>
+            <span class="kpi__trend up">▲ 12,4 %</span>
+          </div>
+          <svg class="hero__chart" viewBox="0 0 300 90" preserveAspectRatio="none">
+            <polyline points="0,70 40,62 80,66 120,48 160,52 200,34 240,38 300,18" />
+          </svg>
+          <p class="hero__card-note">Exemple de tableau de bord financier</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__photo">
+          <!-- Remplace par ta photo : <img src="assets/photo.jpg" alt="Prénom Nom"> -->
+          <div class="photo-placeholder">Ta photo ici</div>
+        </div>
+        <div class="about__text">
+          <h2 class="section__title">À propos</h2>
+          <p>
+            Actuellement en 2e année de BUT GEA, je me forme aux métiers de la comptabilité, de la
+            fiscalité et de la finance d'entreprise. Ce portfolio présente les compétences du
+            programme national que j'ai développées, illustrées par mes SAÉ, projets et expériences.
+          </p>
+          <p>
+            Mon objectif : <strong>[ex. intégrer un cabinet d'expertise comptable en alternance /
+            poursuivre en Master CCA / DCG]</strong>.
+          </p>
+          <ul class="about__facts">
+            <li><span>📍</span> Ville, France</li>
+            <li><span>🎓</span> IUT de [Ville] — BUT GEA</li>
+            <li><span>💼</span> Recherche : stage / alternance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section section--alt" id="competences">
+      <div class="container">
+        <h2 class="section__title">Compétences du BUT GEA</h2>
+        <p class="section__intro">
+          Le BUT GEA est organisé autour de compétences définies par le programme national.
+          En 2e année, je consolide les 3 compétences du tronc commun (niveau 2) et j'acquiers les
+          2 compétences du parcours <strong>Gestion Comptable, Fiscale et Financière (GC2F)</strong>.
+        </p>
+
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" data-filter="all" role="tab">Toutes</button>
+          <button class="tab" data-filter="parcours" role="tab">Parcours GC2F</button>
+          <button class="tab" data-filter="commun" role="tab">Tronc commun</button>
+        </div>
+
+        <div class="skills">
+          <!-- Compétence parcours 1 -->
+          <article class="skill" data-type="parcours">
+            <header class="skill__head">
+              <span class="skill__num">C4</span>
+              <div>
+                <span class="badge badge--gold">Parcours GC2F · Niveau 1</span>
+                <h3>Produire l'information comptable, fiscale et sociale de l'organisation</h3>
+              </div>
+            </header>
+            <ul class="skill__list">
+              <li>Enregistrer les opérations courantes et de fin d'exercice (amortissements, provisions, régularisations)</li>
+              <li>Établir les déclarations de TVA et appréhender le calcul de l'impôt sur les sociétés</li>
+              <li>Réaliser les opérations liées à la paie et aux déclarations sociales</li>
+              <li>Participer à l'établissement des comptes annuels (bilan, compte de résultat)</li>
+            </ul>
+            <div class="skill__tags">
+              <span>Comptabilité approfondie</span><span>Fiscalité</span><span>Paie</span><span>Droit des sociétés</span>
+            </div>
+          </article>
+
+          <!-- Compétence parcours 2 -->
+          <article class="skill" data-type="parcours">
+            <header class="skill__head">
+              <span class="skill__num">C5</span>
+              <div>
+                <span class="badge badge--gold">Parcours GC2F · Niveau 1</span>
+                <h3>Évaluer l'activité de l'organisation</h3>
+              </div>
+            </header>
+            <ul class="skill__list">
+              <li>Réaliser un diagnostic financier : SIG, CAF, bilan fonctionnel, FRNG, BFR, trésorerie</li>
+              <li>Calculer et interpréter des ratios de rentabilité, de solvabilité et de liquidité</li>
+              <li>Construire un budget et un plan de trésorerie prévisionnel</li>
+              <li>Analyser les coûts (coûts complets, coûts partiels, seuil de rentabilité)</li>
+            </ul>
+            <div class="skill__tags">
+              <span>Analyse financière</span><span>Gestion de trésorerie</span><span>Contrôle de gestion</span><span>Maths financières</span>
+            </div>
+          </article>
+
+          <!-- Tronc commun 1 -->
+          <article class="skill" data-type="commun">
+            <header class="skill__head">
+              <span class="skill__num">C1</span>
+              <div>
+                <span class="badge">Tronc commun · Niveau 2</span>
+                <h3>Analyser les processus de l'organisation dans son environnement</h3>
+              </div>
+            </header>
+            <ul class="skill__list">
+              <li>Analyser l'environnement économique, juridique et fiscal d'une organisation</li>
+              <li>Identifier et décrire les processus de gestion (achats, ventes, paie, trésorerie)</li>
+              <li>Repérer les risques et les leviers d'amélioration d'un processus</li>
+            </ul>
+            <div class="skill__tags">
+              <span>Économie</span><span>Droit</span><span>Systèmes d'information</span>
+            </div>
+          </article>
+
+          <!-- Tronc commun 2 -->
+          <article class="skill" data-type="commun">
+            <header class="skill__head">
+              <span class="skill__num">C2</span>
+              <div>
+                <span class="badge">Tronc commun · Niveau 2</span>
+                <h3>Aider à la prise de décision</h3>
+              </div>
+            </header>
+            <ul class="skill__list">
+              <li>Collecter, traiter et fiabiliser des données de gestion</li>
+              <li>Construire des tableaux de bord et des indicateurs de pilotage</li>
+              <li>Formuler des recommandations argumentées à partir d'une analyse chiffrée</li>
+            </ul>
+            <div class="skill__tags">
+              <span>Tableur</span><span>Statistiques</span><span>Tableaux de bord</span>
+            </div>
+          </article>
+
+          <!-- Tronc commun 3 -->
+          <article class="skill" data-type="commun">
+            <header class="skill__head">
+              <span class="skill__num">C3</span>
+              <div>
+                <span class="badge">Tronc commun · Niveau 2</span>
+                <h3>Piloter les relations avec les parties prenantes de l'organisation</h3>
+              </div>
+            </header>
+            <ul class="skill__list">
+              <li>Communiquer des informations financières adaptées à chaque interlocuteur</li>
+              <li>Gérer les relations avec les clients, fournisseurs, banques et administrations</li>
+              <li>Travailler en équipe et conduire un projet</li>
+            </ul>
+            <div class="skill__tags">
+              <span>Communication</span><span>Anglais</span><span>Gestion de projet</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="note">
+          ℹ️ Intitulés basés sur le programme national du BUT GEA (2022). Pense à les ajuster avec le
+          référentiel et les apprentissages critiques exacts fournis par ton IUT.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS / SAÉ ============ -->
+    <section class="section" id="projets">
+      <div class="container">
+        <h2 class="section__title">Projets &amp; SAÉ</h2>
+        <p class="section__intro">
+          Les situations d'apprentissage et d'évaluation (SAÉ) et projets qui démontrent mes compétences.
+        </p>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S3</span>
+              <div class="project__comp"><span>C5</span><span>C2</span></div>
+            </div>
+            <h3>Diagnostic financier d'une PME</h3>
+            <p>
+              Analyse des comptes annuels sur 3 exercices : retraitement du bilan fonctionnel,
+              calcul des SIG et de la CAF, étude de l'équilibre financier et recommandations.
+            </p>
+            <ul class="project__out">
+              <li>Bilan fonctionnel &amp; ratios</li>
+              <li>Rapport de 15 pages + soutenance</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S3</span>
+              <div class="project__comp"><span>C4</span></div>
+            </div>
+            <h3>Travaux de clôture &amp; comptes annuels</h3>
+            <p>
+              Réalisation des écritures d'inventaire (amortissements, dépréciations, provisions,
+              charges et produits constatés d'avance) et établissement des comptes annuels.
+            </p>
+            <ul class="project__out">
+              <li>Journal, grand livre, balance</li>
+              <li>Logiciel : Sage / EBP</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S4</span>
+              <div class="project__comp"><span>C5</span><span>C3</span></div>
+            </div>
+            <h3>Budget &amp; plan de trésorerie</h3>
+            <p>
+              Construction des budgets des ventes, des achats et des charges, puis du budget de
+              trésorerie mensuel avec propositions de financement à court terme.
+            </p>
+            <ul class="project__out">
+              <li>Modèle Excel dynamique</li>
+              <li>Présentation au « banquier »</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S4</span>
+              <div class="project__comp"><span>C4</span><span>C1</span></div>
+            </div>
+            <h3>Déclarations fiscales : TVA &amp; IS</h3>
+            <p>
+              Établissement de déclarations de TVA (CA3), détermination du résultat fiscal et
+              calcul de l'impôt sur les sociétés et des acomptes.
+            </p>
+            <ul class="project__out">
+              <li>Formulaires CA3 / 2065</li>
+              <li>Tableau de passage résultat comptable → fiscal</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S3</span>
+              <div class="project__comp"><span>C5</span><span>C2</span></div>
+            </div>
+            <h3>Calcul de coûts &amp; seuil de rentabilité</h3>
+            <p>
+              Méthode des coûts complets (centres d'analyse) puis analyse coût-volume-profit :
+              marge sur coût variable, seuil de rentabilité, point mort et levier opérationnel.
+            </p>
+            <ul class="project__out">
+              <li>Tableau de répartition des charges</li>
+              <li>Graphique du seuil de rentabilité</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__sem">S4</span>
+              <div class="project__comp"><span>C5</span></div>
+            </div>
+            <h3>Choix d'investissement</h3>
+            <p>
+              Étude de rentabilité d'un projet d'investissement : flux nets de trésorerie, VAN, TRI,
+              délai de récupération, et comparaison emprunt / crédit-bail.
+            </p>
+            <ul class="project__out">
+              <li>Mathématiques financières</li>
+              <li>Plan de financement</li>
+            </ul>
+            <a href="#" class="project__link">Voir le livrable →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CALCULATEUR ============ -->
+    <section class="section section--dark" id="calculateur">
+      <div class="container calc">
+        <div class="calc__intro">
+          <h2 class="section__title">Mini-outil : équilibre financier</h2>
+          <p>
+            Un petit outil interactif pour illustrer l'analyse du bilan fonctionnel.
+            Saisis les masses du bilan et obtiens le <strong>FRNG</strong>, le <strong>BFR</strong>
+            et la <strong>trésorerie nette</strong>.
+          </p>
+          <p class="calc__formula">
+            FRNG = Ressources stables − Emplois stables<br>
+            BFR = Actif circulant (hors tréso) − Dettes circulantes<br>
+            TN = FRNG − BFR
+          </p>
+        </div>
+        <form class="calc__form" id="calcForm" onsubmit="return false;">
+          <label>Ressources stables (k€)
+            <input type="number" id="rs" value="450" step="any">
+          </label>
+          <label>Emplois stables (k€)
+            <input type="number" id="es" value="326" step="any">
+          </label>
+          <label>Actif circulant hors trésorerie (k€)
+            <input type="number" id="ac" value="210" step="any">
+          </label>
+          <label>Dettes circulantes hors trésorerie (k€)
+            <input type="number" id="dc" value="124" step="any">
+          </label>
+          <div class="calc__results">
+            <div><span>FRNG</span><strong id="outFr">—</strong></div>
+            <div><span>BFR</span><strong id="outBfr">—</strong></div>
+            <div><span>Trésorerie nette</span><strong id="outTn">—</strong></div>
+          </div>
+          <p class="calc__verdict" id="verdict"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ OUTILS ============ -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Outils maîtrisés</h2>
+        <div class="tools">
+          <div class="tool"><span class="tool__name">Excel</span><div class="bar"><i style="--lvl:85%"></i></div><small>TCD, RECHERCHEX, graphiques</small></div>
+          <div class="tool"><span class="tool__name">Sage / EBP</span><div class="bar"><i style="--lvl:70%"></i></div><small>Saisie, lettrage, éditions</small></div>
+          <div class="tool"><span class="tool__name">Power BI</span><div class="bar"><i style="--lvl:50%"></i></div><small>Tableaux de bord</small></div>
+          <div class="tool"><span class="tool__name">Pack Office</span><div class="bar"><i style="--lvl:90%"></i></div><small>Word, PowerPoint</small></div>
+          <div class="tool"><span class="tool__name">Anglais</span><div class="bar"><i style="--lvl:65%"></i></div><small>B2 — vocabulaire financier</small></div>
+          <div class="tool"><span class="tool__name">Gestion de projet</span><div class="bar"><i style="--lvl:70%"></i></div><small>Trello, Gantt</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section class="section section--alt" id="parcours">
+      <div class="container">
+        <h2 class="section__title">Parcours</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">2025 — 2027</span>
+            <h3>BUT GEA — Parcours GC2F</h3>
+            <p>IUT de [Ville]. Comptabilité, fiscalité, analyse financière, contrôle de gestion, droit.</p>
+          </li>
+          <li>
+            <span class="timeline__date">Printemps 2026</span>
+            <h3>Stage — Assistant(e) comptable</h3>
+            <p>[Cabinet / entreprise]. Saisie comptable, rapprochements bancaires, préparation des déclarations de TVA.</p>
+          </li>
+          <li>
+            <span class="timeline__date">2025</span>
+            <h3>Baccalauréat [spécialités]</h3>
+            <p>Lycée [Nom], [Ville]. Mention [—].</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <h2 class="section__title">Me contacter</h2>
+        <p>Une offre de stage ou d'alternance, une question ? Écris-moi !</p>
+        <div class="contact__links">
+          <a href="mailto:ton.email@exemple.fr" class="btn btn--primary">✉ ton.email@exemple.fr</a>
+          <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Prénom Nom — Portfolio BUT GEA</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
