@@ -6,3 +6,4 @@ Site statique en HTML et CSS, sans installation : ouvrir `index.html` dans un na
 
 - `index.html` : le contenu
 - `css/style.css` : la mise en forme
+- `js/guilloche.js` : les motifs gravés (cadre, rosaces, vagues)
